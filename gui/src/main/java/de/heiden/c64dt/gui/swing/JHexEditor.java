@@ -1,5 +1,7 @@
 package de.heiden.c64dt.gui.swing;
 
+import org.jspecify.annotations.Nullable;
+
 import javax.swing.*;
 import javax.swing.event.CellEditorListener;
 import javax.swing.event.ChangeEvent;
@@ -11,8 +13,6 @@ import java.awt.event.KeyEvent;
 import java.util.ArrayList;
 import java.util.EventObject;
 import java.util.List;
-
-import org.jspecify.annotations.Nullable;
 
 /**
  * Hex editor.
@@ -62,20 +62,15 @@ public class JHexEditor extends JTable {
         editor.addKeyListener(new KeyAdapter() {
           @Override
           public void keyPressed(KeyEvent e) {
-            if (e.getKeyCode() == KeyEvent.VK_DOWN) {
-              JHexEditor.this.changeSelection(row + 1, column, false, false);
-            } else if (e.getKeyCode() == KeyEvent.VK_UP) {
-              JHexEditor.this.changeSelection(row - 1, column, false, false);
-            } else if (e.getKeyCode() == KeyEvent.VK_LEFT) {
-              JHexEditor.this.changeSelection(row, column - 1, false, false);
-            } else if (e.getKeyCode() == KeyEvent.VK_RIGHT) {
-              JHexEditor.this.changeSelection(row, column + 1, false, false);
-            } else if (e.getKeyCode() == KeyEvent.VK_ENTER) {
-              JHexEditor.this.changeSelection(row - 1, column, false, false);
-            } else {
-              return;
+            switch (e.getKeyCode()) {
+              case KeyEvent.VK_DOWN, KeyEvent.VK_ENTER -> JHexEditor.this.changeSelection(row + 1, column, false, false);
+              case KeyEvent.VK_UP -> JHexEditor.this.changeSelection(row - 1, column, false, false);
+              case KeyEvent.VK_LEFT -> JHexEditor.this.changeSelection(row, column - 1, false, false);
+              case KeyEvent.VK_RIGHT -> JHexEditor.this.changeSelection(row, column + 1, false, false);
+              default -> {
+                return;
+              }
             }
-
             e.consume();
           }
         });
@@ -108,7 +103,7 @@ public class JHexEditor extends JTable {
       @Override
       public void cancelCellEditing() {
         for (var listener : new ArrayList<>(listeners)) {
-          listener.editingStopped(new ChangeEvent(this));
+          listener.editingCanceled(new ChangeEvent(this));
         }
       }
 
@@ -154,26 +149,19 @@ public class JHexEditor extends JTable {
 
     @Override
     public String getColumnName(int columnIndex) {
-      switch (columnIndex) {
-        case 0:
-          return "Hex";
-        case 1:
-          return "ASCII";
-        default:
-          throw new IllegalArgumentException("Wrong column index");
-      }
+      return switch (columnIndex) {
+        case 0 -> "Hex";
+        case 1 -> "ASCII";
+        default -> throw new IllegalArgumentException("Wrong column index");
+      };
     }
 
     @Override
     public Class<?> getColumnClass(int columnIndex) {
-      switch (columnIndex) {
-        case 0:
-          return byte[].class;
-        case 1:
-          return byte[].class;
-        default:
-          throw new IllegalArgumentException("Wrong column index");
-      }
+      return switch (columnIndex) {
+        case 0, 1 -> byte[].class;
+        default -> throw new IllegalArgumentException("Wrong column index");
+      };
     }
 
     @Override
@@ -185,14 +173,10 @@ public class JHexEditor extends JTable {
     public Object getValueAt(int rowIndex, int columnIndex) {
       var line = new byte[width];
       System.arraycopy(bytes, rowIndex * width, line, 0, width);
-      switch (columnIndex) {
-        case 0:
-          return line;
-        case 1:
-          return line;
-        default:
-          throw new IllegalArgumentException("Wrong column index");
-      }
+      return switch (columnIndex) {
+        case 0, 1 -> line;
+        default -> throw new IllegalArgumentException("Wrong column index");
+      };
     }
 
     @Override
