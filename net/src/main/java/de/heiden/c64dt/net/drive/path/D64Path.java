@@ -9,6 +9,7 @@ import de.heiden.c64dt.disk.IDiskImage;
 import de.heiden.c64dt.disk.WrongDiskImageFormatException;
 import de.heiden.c64dt.disk.d64.D64Reader;
 import de.heiden.c64dt.net.drive.stream.IStream;
+import de.heiden.c64dt.net.drive.stream.NullStream;
 
 /**
  * Path to a D64 image file.
@@ -37,7 +38,7 @@ public class D64Path extends AbstractPath {
   @SuppressWarnings("NullAway") // Not implemented yet.
   protected IStream doFile(byte[] filename) throws FileNotFoundException {
     // TODO Implement.
-    return null;
+    return new NullStream();
   }
 
   @Override
