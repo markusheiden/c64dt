@@ -7,6 +7,10 @@ import javafx.scene.image.WritableImage;
 import javafx.scene.layout.Region;
 import javafx.scene.paint.Color;
 
+import static de.heiden.c64dt.gui.C64Color.BLUE;
+import static de.heiden.c64dt.gui.C64Color.LIGHT_BLUE;
+import static de.heiden.c64dt.gui.javafx.JavaFXColors.COLOR;
+
 /**
  * Base class for component displaying C64 content.
  */
@@ -37,16 +41,14 @@ public abstract class C64Component extends Region {
   private final ImageView _view;
 
   /**
-   * Foreground color.
+   * Foreground color. Defaults to the foreground color of the C64.
    */
-  @SuppressWarnings("NullAway.Init")
-  private Color _foreground;
+  private Color _foreground = COLOR[LIGHT_BLUE.ordinal()];
 
   /**
-   * Background color.
+   * Background color. Defaults to the background color of the C64.
    */
-  @SuppressWarnings("NullAway.Init")
-  private Color _background;
+  private Color _background = COLOR[BLUE.ordinal()];
 
   /**
    * Constructor.
@@ -135,7 +137,7 @@ public abstract class C64Component extends Region {
    * @param foreground Foreground color index.
    */
   public void setForegroundColor(int foreground) {
-    _foreground = JavaFXColors.COLOR[foreground];
+    _foreground = COLOR[foreground];
   }
 
   /**
@@ -160,7 +162,7 @@ public abstract class C64Component extends Region {
    * @param background Background color index.
    */
   public void setBackgroundColor(int background) {
-    _background = JavaFXColors.COLOR[background];
+    _background = COLOR[background];
   }
 
   /**
