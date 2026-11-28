@@ -4,6 +4,8 @@ package de.heiden.c64dt.net.drive.stream;
  * Stream for not used stream.
  */
 public class NullStream implements IStream {
+  private static final byte[] EMPTY = new byte[0];
+
   @Override
   public boolean isOpen() {
     // Stream is always closed.
@@ -19,9 +21,9 @@ public class NullStream implements IStream {
   }
 
   @Override
-  @SuppressWarnings("NullAway") // Never called, because this stream is never open.
   public byte[] read(int length) {
-    return null;
+    // Never called, because this stream is never open.
+    return EMPTY;
   }
 
   @Override
