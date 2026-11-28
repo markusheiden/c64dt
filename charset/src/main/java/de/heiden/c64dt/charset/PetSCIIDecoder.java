@@ -40,6 +40,7 @@ public class PetSCIIDecoder extends AbstractDecoder {
    *
    * @param b Encoded char.
    */
+  @Override
   protected char toChar(byte b) throws UnmappableCharacterException {
     var c = b & 0xFF;
     if (c >= 0x41 && c <= 0x5A) {

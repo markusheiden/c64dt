@@ -57,6 +57,7 @@ public enum Error {
     return result;
   }
 
+  @Override
   public String toString() {
     return FORMAT.format(code) + ", " + description;
   }

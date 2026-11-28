@@ -12,6 +12,7 @@ public interface ILabel extends Comparable<ILabel> {
   /**
    * String representation of this label.
    */
+  @Override
   String toString();
 
   /**
