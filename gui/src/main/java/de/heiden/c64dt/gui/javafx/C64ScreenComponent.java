@@ -79,8 +79,6 @@ public abstract class C64ScreenComponent extends C64Component {
    * @param imageData New backing image data.
    */
   protected void updateImageData(byte[] imageData) {
-//    requireThat("imageData", imageData).isNotNull();
-
     final var width = getImageWidth();
     final var height = getImageHeight();
     final var lineOffset = _lineLength - width;
