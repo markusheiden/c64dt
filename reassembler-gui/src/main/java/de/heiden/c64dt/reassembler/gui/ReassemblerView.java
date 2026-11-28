@@ -30,18 +30,14 @@ public class ReassemblerView extends JFrame {
    */
   private final Logger logger = LoggerFactory.getLogger(getClass());
 
-  @SuppressWarnings("NullAway.Init")
-  private Reassembler reassembler;
+  private Reassembler reassembler = new Reassembler();
 
   private @Nullable File currentFile;
 
-  @SuppressWarnings("NullAway.Init")
-  private JMenuItem fileOpen;
-  @SuppressWarnings("NullAway.Init")
-  private JMenuItem fileLoad;
-  private JMenuItem fileSave;
-  @SuppressWarnings("NullAway.Init")
-  private JMenuItem fileSaveAs;
+  private final JMenuItem fileOpen = new JMenuItem("Reassemble...");
+  private final JMenuItem fileLoad = new JMenuItem("Load...");
+  private final JMenuItem fileSave = new JMenuItem("Save");
+  private final JMenuItem fileSaveAs = new JMenuItem("Save as...");
 
   /**
    * The code view.
@@ -97,7 +93,7 @@ public class ReassemblerView extends JFrame {
     pack();
     setExtendedState(JFrame.MAXIMIZED_BOTH);
 
-    use(new Reassembler());
+    use(reassembler);
     // For testing purposes only...
     reassemble();
 
@@ -158,7 +154,6 @@ public class ReassemblerView extends JFrame {
     var file = new JMenu("File");
     menuBar.add(file);
 
-    fileOpen = new JMenuItem("Reassemble...");
     file.add(fileOpen);
     fileOpen.addActionListener(actionEvent -> {
       try {
@@ -178,7 +173,6 @@ public class ReassemblerView extends JFrame {
       updateGUI();
     });
 
-    fileLoad = new JMenuItem("Load...");
     file.add(fileLoad);
     fileLoad.addActionListener(actionEvent -> {
       try {
@@ -200,7 +194,6 @@ public class ReassemblerView extends JFrame {
       updateGUI();
     });
 
-    fileSave = new JMenuItem("Save");
     file.add(fileSave);
     fileSave.addActionListener(actionEvent -> {
       try {
@@ -213,7 +206,6 @@ public class ReassemblerView extends JFrame {
       updateGUI();
     });
 
-    fileSaveAs = new JMenuItem("Save as...");
     file.add(fileSaveAs);
     fileSaveAs.addActionListener(actionEvent -> {
       try {

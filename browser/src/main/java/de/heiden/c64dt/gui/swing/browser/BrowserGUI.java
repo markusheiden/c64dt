@@ -10,10 +10,8 @@ import de.heiden.c64dt.disk.IDiskImage;
  * GUI of the browser.
  */
 public class BrowserGUI extends JPanel {
-  @SuppressWarnings("NullAway.Init")
-  private JDirectory directory;
-  @SuppressWarnings("NullAway.Init")
-  private JBam bam;
+  private final JDirectory directory = new JDirectory();
+  private final JBam bam = new JBam();
 
   public BrowserGUI() {
     setLayout(new BorderLayout());
@@ -38,7 +36,6 @@ public class BrowserGUI extends JPanel {
     var result = new JPanel();
     result.setLayout(new BorderLayout());
 
-    directory = new JDirectory();
     result.add(directory, BorderLayout.CENTER);
 
     return result;
@@ -48,7 +45,6 @@ public class BrowserGUI extends JPanel {
     var result = new JPanel();
     result.setLayout(new BorderLayout());
 
-    bam = new JBam();
     result.add(bam, BorderLayout.CENTER);
 
     return result;

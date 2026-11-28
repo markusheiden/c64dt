@@ -31,8 +31,7 @@ public class CodeView implements ApplicationListener<ReassemblerEvent> {
   /**
    * The table.
    */
-  @SuppressWarnings("NullAway.Init")
-  private JTable table;
+  private final JTable table;
 
   /**
    * Model.
@@ -42,8 +41,7 @@ public class CodeView implements ApplicationListener<ReassemblerEvent> {
   /**
    * Context menu.
    */
-  @SuppressWarnings("NullAway.Init")
-  private JPopupMenu contextMenu;
+  private final JPopupMenu contextMenu;
 
   /**
    * Spring event publisher.
@@ -56,6 +54,8 @@ public class CodeView implements ApplicationListener<ReassemblerEvent> {
    */
   public CodeView() {
     model = new CodeTableModel();
+    table = new JTable(model);
+    contextMenu = new JPopupMenu();
   }
 
   /**
@@ -71,7 +71,6 @@ public class CodeView implements ApplicationListener<ReassemblerEvent> {
    * Create GUI representation.
    */
   public JComponent createComponent() {
-    table = new JTable(model);
     var columnModel = table.getColumnModel();
     columnModel.getColumn(0).setMaxWidth(40);
     columnModel.getColumn(1).setMaxWidth(40);
@@ -85,7 +84,6 @@ public class CodeView implements ApplicationListener<ReassemblerEvent> {
     table.setFont(new Font(Font.MONOSPACED, Font.PLAIN, 14));
     table.setSelectionMode(ListSelectionModel.MULTIPLE_INTERVAL_SELECTION);
 
-    contextMenu = new JPopupMenu();
     new GotoActions(table).addToMenu(contextMenu);
     contextMenu.add(new JSeparator());
     new CodeTypeActions(table).addToMenu(contextMenu);
