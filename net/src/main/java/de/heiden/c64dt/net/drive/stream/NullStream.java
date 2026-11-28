@@ -13,12 +13,10 @@ public class NullStream implements IStream {
   }
 
   @Override
-  public void open(byte[] data) {
-  }
+  public void open(byte[] data) {}
 
   @Override
-  public void incrementPosition(int increment) {
-  }
+  public void incrementPosition(int increment) {}
 
   @Override
   public byte[] read(int length) {
@@ -27,10 +25,8 @@ public class NullStream implements IStream {
   }
 
   @Override
-  public void write(byte[] data) {
-  }
+  public void write(byte[] data) {}
 
   @Override
-  public void close() {
-  }
+  public void close() {}
 }
