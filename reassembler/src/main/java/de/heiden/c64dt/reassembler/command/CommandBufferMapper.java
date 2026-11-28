@@ -25,7 +25,6 @@ import static com.github.cowwoc.requirements10.java.DefaultJavaValidators.requir
 @XmlType
 public class CommandBufferMapper extends XmlAdapter<CommandBufferMapper, CommandBuffer> {
   @XmlElement(name = "code")
-  @SuppressWarnings("NullAway.Init")
   private byte[] code;
 
   @XmlElement(name = "address")
@@ -55,7 +54,6 @@ public class CommandBufferMapper extends XmlAdapter<CommandBufferMapper, Command
     @XmlJavaTypeAdapter(type = int.class, value = HexByteAdapter.class)
     private int arguments;
     @XmlValue
-    @SuppressWarnings("NullAway.Init")
     private CodeType type;
   }
 
@@ -72,7 +70,6 @@ public class CommandBufferMapper extends XmlAdapter<CommandBufferMapper, Command
     @XmlJavaTypeAdapter(type = Integer.class, value = HexWordAdapter.class)
     private @Nullable Integer end;
     @XmlValue
-    @SuppressWarnings("NullAway.Init")
     private CodeType type;
   }
 

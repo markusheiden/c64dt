@@ -70,6 +70,11 @@ subprojects {
             error("NullAway")
             option("NullAway:AnnotatedPackages", "de.heiden.c64dt")
             option("NullAway:JSpecifyMode", "true")
+            // JAXB sets the mapped fields.
+            option(
+                "NullAway:ExcludedFieldAnnotations",
+                "jakarta.xml.bind.annotation.XmlElement,jakarta.xml.bind.annotation.XmlValue"
+            )
         }
     }
 
