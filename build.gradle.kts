@@ -64,10 +64,67 @@ subprojects {
     }
 
     tasks.withType<JavaCompile>().configureEach {
+        // Fail on the warnings of Error Prone too.
+        options.compilerArgs.add("-Werror")
         options.errorprone {
-            // Check just the null safety and missing @Override annotations.
-            disableAllChecks = true
+            // Enable all checks, including the ones disabled by default and the suggestions.
+            allDisabledChecksAsWarnings = true
+            allSuggestionsAsWarnings = true
             error("NullAway", "MissingOverride")
+            // Checks with findings in the code.
+            disable(
+                "AddNullMarkedToClass",
+                "AssignmentExpression",
+                "AvoidCommonTypeNames",
+                "AvoidObjectArrays",
+                "BooleanParameter",
+                "CanIgnoreReturnValueSuggester",
+                "CatchAndPrintStackTrace",
+                "CheckedExceptionNotThrown",
+                "ClassNamedLikeTypeParameter",
+                "DefaultCharset",
+                "DefaultLocale",
+                "EffectivelyPrivate",
+                "EmptyBlockTag",
+                "EnumOrdinal",
+                "FieldCanBeFinal",
+                "IdentifierName",
+                "ImmutableEnumChecker",
+                "InconsistentOverloads",
+                "InheritDoc",
+                "InputStreamSlowMultibyteRead",
+                "Interruption",
+                "InvalidBlockTag",
+                "JSpecifyUnrecognizedAnnotationLocation",
+                "Java8ApiChecker",
+                "MethodCanBeStatic",
+                "MissingJavadoc",
+                "MutablePublicArray",
+                "NegativeBoolean",
+                "NonFinalStaticField",
+                "OperatorPrecedence",
+                "PrivateConstructorForUtilityClass",
+                "RedundantNullCheck",
+                "RemoveUnusedImports",
+                "SelfComparison",
+                "ShortCircuitBoolean",
+                "StatementSwitchToExpressionSwitch",
+                "StringCaseLocaleUsage",
+                "SystemOut",
+                "ThreadJoinLoop",
+                "TraditionalJavadocToMarkdown",
+                "UngroupedOverloads",
+                "UnnecessaryFinal",
+                "UnnecessaryParentheses",
+                "UnsynchronizedOverridesSynchronized",
+                "UnusedException",
+                "UnusedMethod",
+                "UnusedVariable",
+                "Var",
+                "VarWithPrimitive",
+                "WildcardImport",
+                "YodaCondition"
+            )
             option("NullAway:AnnotatedPackages", "de.heiden.c64dt")
             option("NullAway:JSpecifyMode", "true")
             // JAXB sets the mapped fields.
