@@ -69,8 +69,8 @@ public class DirectoryStream extends AbstractStream {
       writeByte(SPACE);
     }
     writeByte(SPACE);
-    writeBytes(encode(file.getMode().getType().getExtension()));
-    writeByte(file.getMode().isLocked() ? LOWER : SPACE);
+    writeBytes(encode(file.getMode().type().getExtension()));
+    writeByte(file.getMode().locked() ? LOWER : SPACE);
     writeByte(SPACE);
     writeByte(0x00);
   }

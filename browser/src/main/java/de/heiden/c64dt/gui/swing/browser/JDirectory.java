@@ -72,10 +72,10 @@ public class JDirectory extends JList<Object> {
         text[i + name.length] = 0x22; // '"'
         i += 16 + 1;
         text[i++] = 0x20; // ' '
-        C64Charset.LOWER.toBytes(file.getMode().getType().toString(), text, i);
+        C64Charset.LOWER.toBytes(file.getMode().type().toString(), text, i);
         i += 3;
         requireThat(i, "i").isEqualTo(text.length - 1, "text.length - 1");
-        if (file.getMode().isLocked()) {
+        if (file.getMode().locked()) {
           text[i++] = 0x3C; // '<'
         }
       }

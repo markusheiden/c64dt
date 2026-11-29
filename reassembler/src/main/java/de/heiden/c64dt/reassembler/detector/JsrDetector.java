@@ -80,8 +80,8 @@ public class JsrDetector implements IDetector {
 
       // Mark subroutine calls.
       for (int index : references) {
-        var arguments = subroutine.getArguments();
-        var type = subroutine.getType();
+        var arguments = subroutine.arguments();
+        var type = subroutine.type();
 
         if (arguments == 0) {
           logger.debug("Known subroutine with zero terminated argument ({}) at address {}, referenced at index {}", type, hexWord(address), hexWord(index));

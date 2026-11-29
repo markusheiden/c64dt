@@ -92,8 +92,8 @@ public class CommandBufferMapper extends XmlAdapter<CommandBufferMapper, Command
     for (var entry : commands.getSubroutines().entrySet()) {
       var subroutine = new SubroutineMapper();
       subroutine.address = entry.getKey();
-      subroutine.arguments = entry.getValue().getArguments();
-      subroutine.type = entry.getValue().getType();
+      subroutine.arguments = entry.getValue().arguments();
+      subroutine.type = entry.getValue().type();
       result.subroutines.add(subroutine);
     }
 

@@ -288,7 +288,7 @@ public class CommandBuffer implements Iterable<ICommand> {
    * @param subroutine Subroutine.
    */
   public void addSubroutine(Subroutine subroutine) {
-    var removed = subroutines.put(subroutine.getAddress(), subroutine);
+    var removed = subroutines.put(subroutine.address(), subroutine);
     // Check that there are no doubled subroutines.
     requireThat(removed, "removed").isNull();
   }
