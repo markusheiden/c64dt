@@ -112,7 +112,6 @@ subprojects {
                 "ThreadJoinLoop",
                 "TraditionalJavadocToMarkdown",
                 "UngroupedOverloads",
-                "UnnecessaryFinal",
                 "UnnecessaryParentheses",
                 "UnsynchronizedOverridesSynchronized",
                 "UnusedException",

@@ -29,7 +29,7 @@ public class GotoActions {
    *
    * @param table The table this action works on.
    */
-  public GotoActions(final JTable table) {
+  public GotoActions(JTable table) {
     this.table = table;
 
     gotoAction = createGotoAction();

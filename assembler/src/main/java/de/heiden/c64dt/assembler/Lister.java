@@ -68,7 +68,7 @@ public class Lister {
   boolean listLine(ICodeBuffer code, BufferedWriter output) throws IOException {
     var pc = code.getCurrentAddress();
     // Next address is not used for searching for the next command, because the linking may be broken.
-    final var nextAddress = code.readWord();
+    var nextAddress = code.readWord();
     if (nextAddress == 0) {
       return false;
     }

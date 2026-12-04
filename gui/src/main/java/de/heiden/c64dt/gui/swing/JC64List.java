@@ -40,7 +40,7 @@ public class JC64List extends JList<String> {
    * @param factor Zoom factor.
    * @param resizable Is the backing image resizable?
    */
-  public JC64List(int columns, int rows, final double factor, final boolean resizable) {
+  public JC64List(int columns, int rows, double factor, boolean resizable) {
     _rows = rows;
     _columns = columns;
     _factor = factor;

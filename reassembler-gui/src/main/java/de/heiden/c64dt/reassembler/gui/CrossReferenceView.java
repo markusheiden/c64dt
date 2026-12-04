@@ -53,7 +53,7 @@ public class CrossReferenceView implements ApplicationListener<ReassemblerEvent>
    * Create GUI representation.
    */
   public JComponent createComponent() {
-    final var table = new JTable(model);
+    var table = new JTable(model);
     table.setAutoResizeMode(JTable.AUTO_RESIZE_OFF);
     var columnModel = table.getColumnModel();
     columnModel.getColumn(0).setMaxWidth(40);

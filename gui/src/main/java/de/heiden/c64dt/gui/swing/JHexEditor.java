@@ -48,7 +48,7 @@ public class JHexEditor extends JTable {
       private final List<CellEditorListener> listeners = new ArrayList<>();
 
       @Override
-      public Component getTableCellEditorComponent(JTable table, Object value, boolean isSelected, final int row, final int column) {
+      public Component getTableCellEditorComponent(JTable table, Object value, boolean isSelected, int row, int column) {
         var text = (byte[]) value;
         var editor = new JC64TextArea(text.length, 1, 2, false);
         if (isSelected) {
@@ -119,8 +119,8 @@ public class JHexEditor extends JTable {
     });
   }
 
-  public void setBytes(final byte[] bytes) {
-    final var width = 16;
+  public void setBytes(byte[] bytes) {
+    var width = 16;
     setModel(new JHexEditorTableModel(bytes, width));
   }
 

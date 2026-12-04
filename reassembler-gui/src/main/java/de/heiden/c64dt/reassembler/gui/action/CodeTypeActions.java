@@ -41,7 +41,7 @@ public class CodeTypeActions {
    *
    * @param table The table this action works on.
    */
-  public CodeTypeActions(final JTable table) {
+  public CodeTypeActions(JTable table) {
     this.table = table;
 
     markAsUnknownAction = createMarkAsUnknownAction();

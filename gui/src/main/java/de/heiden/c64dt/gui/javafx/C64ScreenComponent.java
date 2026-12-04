@@ -78,9 +78,9 @@ public abstract class C64ScreenComponent extends C64Component {
    * @param imageData New backing image data.
    */
   protected void updateImageData(byte[] imageData) {
-    final var width = getImageWidth();
-    final var height = getImageHeight();
-    final var lineOffset = _lineLength - width;
+    var width = getImageWidth();
+    var height = getImageHeight();
+    var lineOffset = _lineLength - width;
 
     // Convert color indexes to ARGB colors.
     for (int p = 0, d = _offset, row = 0; row < height; row++) {
@@ -90,7 +90,7 @@ public abstract class C64ScreenComponent extends C64Component {
       d += lineOffset;
     }
 
-    final var writer = getPixelWriter();
+    var writer = getPixelWriter();
     Platform.runLater(() -> writer.setPixels(0, 0, width, height, format, pixels, 0, width));
   }
 

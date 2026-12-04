@@ -113,8 +113,8 @@ public class JDirectory extends JList<Object> {
    *
    * @param directory Directory.
    */
-  public void setDirectory(final IDirectory directory) {
-    final var files = directory.getFiles();
+  public void setDirectory(IDirectory directory) {
+    var files = directory.getFiles();
     files.removeIf(file -> !file.getMode().isVisible());
 
     setModel(new ListModel<>() {
