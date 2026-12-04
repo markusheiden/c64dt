@@ -84,7 +84,6 @@ subprojects {
                 "CatchAndPrintStackTrace",
                 "CheckedExceptionNotThrown",
                 "ClassNamedLikeTypeParameter",
-                "DefaultCharset",
                 "DefaultLocale",
                 "EffectivelyPrivate",
                 "EmptyBlockTag",

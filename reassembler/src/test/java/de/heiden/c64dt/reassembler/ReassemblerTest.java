@@ -20,7 +20,7 @@ public class ReassemblerTest {
   public static void disassemble() throws Exception {
     new Disassembler().disassemble(
       CodeBuffer.fromProgram(new FileInputStream("./dummy2.prg")),
-      new OutputStreamWriter(System.out));
+      new OutputStreamWriter(System.out, System.out.charset()));
   }
 
   public static void reassemble() throws Exception {

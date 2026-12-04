@@ -37,7 +37,7 @@ public class XmlUtil {
    * @param xml XML.
    */
   public static void println(byte[] xml) throws Exception {
-    IOUtils.copy(new InputStreamReader(new ByteArrayInputStream(xml), StandardCharsets.UTF_8), new PrintWriter(System.out));
+    IOUtils.copy(new InputStreamReader(new ByteArrayInputStream(xml), StandardCharsets.UTF_8), new PrintWriter(System.out, false, System.out.charset()));
     System.out.println();
     System.out.flush();
   }
