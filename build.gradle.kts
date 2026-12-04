@@ -117,8 +117,7 @@ subprojects {
                 "UnusedMethod",
                 "UnusedVariable",
                 "Var",
-                "VarWithPrimitive",
-                "WildcardImport"
+                "VarWithPrimitive"
             )
             option("NullAway:AnnotatedPackages", "de.heiden.c64dt")
             option("NullAway:JSpecifyMode", "true")

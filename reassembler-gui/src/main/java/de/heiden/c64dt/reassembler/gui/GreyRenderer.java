@@ -1,8 +1,9 @@
 package de.heiden.c64dt.reassembler.gui;
 
-import javax.swing.*;
+import javax.swing.JTable;
 import javax.swing.table.DefaultTableCellRenderer;
-import java.awt.*;
+import java.awt.Color;
+import java.awt.Component;
 
 /**
  * Renders text with grey foreground color.

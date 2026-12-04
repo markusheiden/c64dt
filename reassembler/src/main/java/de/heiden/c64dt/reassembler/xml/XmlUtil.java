@@ -3,7 +3,11 @@ package de.heiden.c64dt.reassembler.xml;
 import org.apache.commons.io.IOUtils;
 
 import jakarta.xml.bind.JAXB;
-import java.io.*;
+import java.io.ByteArrayInputStream;
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.io.OutputStream;
+import java.io.PrintWriter;
 import java.nio.charset.StandardCharsets;
 
 /**

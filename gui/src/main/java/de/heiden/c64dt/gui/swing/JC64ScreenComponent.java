@@ -1,6 +1,6 @@
 package de.heiden.c64dt.gui.swing;
 
-import java.awt.*;
+import java.awt.Color;
 import java.awt.image.ColorModel;
 import java.awt.image.MemoryImageSource;
 import java.util.Objects;

@@ -1,8 +1,11 @@
 package de.heiden.c64dt.gui.swing.browser;
 
-import java.awt.*;
+import java.awt.Color;
+import java.awt.Dimension;
+import java.awt.Font;
+import java.awt.Graphics;
 
-import javax.swing.*;
+import javax.swing.JComponent;
 
 import de.heiden.c64dt.disk.IDiskImage;
 import org.jspecify.annotations.Nullable;

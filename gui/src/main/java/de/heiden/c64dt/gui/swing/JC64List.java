@@ -2,8 +2,11 @@ package de.heiden.c64dt.gui.swing;
 
 import de.heiden.c64dt.gui.C64Color;
 
-import javax.swing.*;
-import java.awt.*;
+import javax.swing.DefaultListModel;
+import javax.swing.JFrame;
+import javax.swing.JList;
+import javax.swing.WindowConstants;
+import java.awt.Dimension;
 import java.awt.event.ComponentAdapter;
 import java.awt.event.ComponentEvent;
 

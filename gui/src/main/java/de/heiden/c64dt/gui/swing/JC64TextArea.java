@@ -5,10 +5,12 @@ import de.heiden.c64dt.charset.C64Charset;
 import de.heiden.c64dt.gui.C64Color;
 import org.jspecify.annotations.Nullable;
 
-import javax.swing.*;
-import java.awt.*;
+import javax.swing.JFrame;
+import javax.swing.WindowConstants;
+import java.awt.Color;
 import java.awt.event.ComponentAdapter;
 import java.awt.event.ComponentEvent;
+import java.awt.Graphics;
 import java.util.StringTokenizer;
 
 /**

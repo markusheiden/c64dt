@@ -1,10 +1,12 @@
 package de.heiden.c64dt.gui.swing.browser;
 
-import java.awt.*;
+import java.awt.Dimension;
 import java.util.Arrays;
 
-import javax.swing.*;
 import javax.swing.event.ListDataListener;
+import javax.swing.JList;
+import javax.swing.ListModel;
+import javax.swing.ListSelectionModel;
 
 import de.heiden.c64dt.charset.C64Charset;
 import de.heiden.c64dt.disk.IDirectory;

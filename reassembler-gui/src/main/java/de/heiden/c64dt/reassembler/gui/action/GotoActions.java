@@ -4,7 +4,10 @@ import de.heiden.c64dt.reassembler.command.OpcodeCommand;
 import de.heiden.c64dt.reassembler.gui.CodeTableModel;
 import de.heiden.c64dt.reassembler.gui.util.TableUtil;
 
-import javax.swing.*;
+import javax.swing.AbstractAction;
+import javax.swing.Action;
+import javax.swing.JPopupMenu;
+import javax.swing.JTable;
 import java.awt.event.ActionEvent;
 import java.awt.event.MouseAdapter;
 import java.awt.event.MouseEvent;

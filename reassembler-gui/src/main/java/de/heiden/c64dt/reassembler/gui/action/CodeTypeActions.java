@@ -3,7 +3,10 @@ package de.heiden.c64dt.reassembler.gui.action;
 import de.heiden.c64dt.assembler.CodeType;
 import de.heiden.c64dt.reassembler.gui.CodeTableModel;
 
-import javax.swing.*;
+import javax.swing.AbstractAction;
+import javax.swing.Action;
+import javax.swing.JPopupMenu;
+import javax.swing.JTable;
 import java.awt.event.ActionEvent;
 import java.util.Objects;
 

@@ -2,7 +2,7 @@ package de.heiden.c64dt.reassembler.gui;
 
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 
-import javax.swing.*;
+import javax.swing.UIManager;
 
 /**
  * Reassembler start class.

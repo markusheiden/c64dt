@@ -1,7 +1,7 @@
 package de.heiden.c64dt.reassembler.gui.util;
 
-import javax.swing.*;
-import java.awt.*;
+import javax.swing.JTable;
+import java.awt.Rectangle;
 
 /**
  * Static helpers for JTable.
