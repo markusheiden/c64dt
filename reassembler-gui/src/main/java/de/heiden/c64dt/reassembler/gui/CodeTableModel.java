@@ -60,6 +60,8 @@ public class CodeTableModel extends DefaultTableModel {
     /**
      * Update table model from commands.
      */
+    // The null check is kept for its TODO.
+    @SuppressWarnings("RedundantNullCheck")
     public void update() {
         // Clear old model.
         setRowCount(0);

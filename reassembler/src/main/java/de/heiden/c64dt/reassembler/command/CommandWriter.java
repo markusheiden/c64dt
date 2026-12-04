@@ -34,6 +34,8 @@ public class CommandWriter {
    *
    * @param commands Command buffer.
    */
+  // The null check is kept for its TODO.
+  @SuppressWarnings("RedundantNullCheck")
   public void write(CommandBuffer commands) throws IOException {
     // Start address.
     output.append("*=").append(hexWord(commands.getStartAddress())).append("\n");
@@ -55,19 +57,15 @@ public class CommandWriter {
       line.setLength(0);
 
       // Debug output: prefixes.
-      if (command == null) {
-        line.append("?");
-      } else {
-        if (!command.isReachable()) {
-          line.append("U");
+      if (!command.isReachable()) {
+        line.append("U");
+      }
+      for (var i = 1; i < command.getSize(); i++) {
+        if (commands.hasCodeLabel(pc + i)) {
+          line.append("C");
         }
-        for (var i = 1; i < command.getSize(); i++) {
-          if (commands.hasCodeLabel(pc + i)) {
-            line.append("C");
-          }
-          if (commands.hasDataLabel(pc + i)) {
-            line.append("D");
-          }
+        if (commands.hasDataLabel(pc + i)) {
+          line.append("D");
         }
       }
       fillSpaces(line, 5);

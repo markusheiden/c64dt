@@ -104,7 +104,6 @@ subprojects {
                 "NonFinalStaticField",
                 "OperatorPrecedence",
                 "PrivateConstructorForUtilityClass",
-                "RedundantNullCheck",
                 "SelfComparison",
                 "ShortCircuitBoolean",
                 "StatementSwitchToExpressionSwitch",
