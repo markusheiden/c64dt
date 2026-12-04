@@ -111,7 +111,6 @@ subprojects {
                 "SelfComparison",
                 "ShortCircuitBoolean",
                 "StatementSwitchToExpressionSwitch",
-                "StringCaseLocaleUsage",
                 "SystemOut",
                 "ThreadJoinLoop",
                 "TraditionalJavadocToMarkdown",
