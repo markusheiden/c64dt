@@ -105,7 +105,6 @@ subprojects {
                 "OperatorPrecedence",
                 "PrivateConstructorForUtilityClass",
                 "RedundantNullCheck",
-                "RemoveUnusedImports",
                 "SelfComparison",
                 "ShortCircuitBoolean",
                 "StatementSwitchToExpressionSwitch",

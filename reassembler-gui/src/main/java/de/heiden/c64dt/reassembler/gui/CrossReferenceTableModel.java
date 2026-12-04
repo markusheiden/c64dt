@@ -1,13 +1,11 @@
 package de.heiden.c64dt.reassembler.gui;
 
 import de.heiden.c64dt.reassembler.Reassembler;
-import de.heiden.c64dt.reassembler.command.CommandBuffer;
 import org.jspecify.annotations.Nullable;
 
 import javax.swing.table.DefaultTableModel;
 import java.util.HashMap;
 import java.util.Map;
-import java.util.SortedSet;
 
 import static de.heiden.c64dt.bytes.HexUtil.hexWordPlain;
 

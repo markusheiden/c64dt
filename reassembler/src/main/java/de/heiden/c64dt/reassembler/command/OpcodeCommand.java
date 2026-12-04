@@ -5,9 +5,7 @@ import java.util.List;
 
 import de.heiden.c64dt.assembler.CodeType;
 import de.heiden.c64dt.assembler.Opcode;
-import de.heiden.c64dt.assembler.OpcodeMode;
 import de.heiden.c64dt.bytes.ByteUtil;
-import de.heiden.c64dt.reassembler.label.ILabel;
 
 import static com.github.cowwoc.requirements10.java.DefaultJavaValidators.requireThat;
 

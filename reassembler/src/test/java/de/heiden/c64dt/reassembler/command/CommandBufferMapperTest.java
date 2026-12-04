@@ -8,7 +8,6 @@ import org.junit.jupiter.api.Test;
 
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
-import java.util.SortedMap;
 
 import static org.assertj.core.api.Assertions.assertThat;
 

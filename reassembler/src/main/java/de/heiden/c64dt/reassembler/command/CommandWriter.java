@@ -2,12 +2,9 @@ package de.heiden.c64dt.reassembler.command;
 
 import java.io.IOException;
 import java.io.Writer;
-import java.util.Collection;
-import java.util.List;
 import java.util.TreeSet;
 
 import de.heiden.c64dt.reassembler.label.ExternalLabel;
-import de.heiden.c64dt.reassembler.label.ILabel;
 
 import static de.heiden.c64dt.bytes.HexUtil.hex;
 import static de.heiden.c64dt.bytes.HexUtil.hexBytePlain;

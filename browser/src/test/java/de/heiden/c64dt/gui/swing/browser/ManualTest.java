@@ -1,7 +1,6 @@
 package de.heiden.c64dt.gui.swing.browser;
 
 import de.heiden.c64dt.charset.C64Charset;
-import de.heiden.c64dt.disk.IDiskImage;
 import de.heiden.c64dt.disk.SectorInputStream;
 import de.heiden.c64dt.disk.d64.D64Reader;
 import org.apache.commons.io.FileUtils;
@@ -12,7 +11,6 @@ import javax.swing.*;
 import java.io.BufferedReader;
 import java.io.ByteArrayInputStream;
 import java.io.File;
-import java.io.InputStream;
 import java.io.InputStreamReader;
 
 /**

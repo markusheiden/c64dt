@@ -1,10 +1,7 @@
 package de.heiden.c64dt.reassembler.detector;
 
 import de.heiden.c64dt.assembler.CodeType;
-import de.heiden.c64dt.assembler.OpcodeType;
 import de.heiden.c64dt.reassembler.command.CommandBuffer;
-import de.heiden.c64dt.reassembler.command.CommandIterator;
-import de.heiden.c64dt.reassembler.command.ICommand;
 import de.heiden.c64dt.reassembler.command.OpcodeCommand;
 
 import static de.heiden.c64dt.assembler.OpcodeType.BRK;

@@ -1,7 +1,6 @@
 package de.heiden.c64dt.reassembler.command;
 
 import java.util.Iterator;
-import java.util.Objects;
 
 import de.heiden.c64dt.assembler.CodeType;
 import de.heiden.c64dt.reassembler.label.ILabel;

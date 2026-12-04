@@ -1,7 +1,6 @@
 package de.heiden.c64dt.gui.swing.browser;
 
 import java.awt.*;
-import java.awt.geom.Rectangle2D;
 
 import javax.swing.*;
 

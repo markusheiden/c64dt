@@ -2,7 +2,6 @@ package de.heiden.c64dt.bytes;
 
 import java.io.FileInputStream;
 import java.io.IOException;
-import java.io.InputStream;
 
 /**
  * Util class to load resources as byte arrays.

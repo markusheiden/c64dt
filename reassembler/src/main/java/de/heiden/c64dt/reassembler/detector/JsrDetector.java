@@ -4,15 +4,11 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.Map.Entry;
 import java.util.Objects;
 
 import de.heiden.c64dt.assembler.CodeBuffer;
 import de.heiden.c64dt.assembler.CodeType;
-import de.heiden.c64dt.assembler.Opcode;
 import de.heiden.c64dt.reassembler.command.CommandBuffer;
-import de.heiden.c64dt.reassembler.command.CommandIterator;
-import de.heiden.c64dt.reassembler.command.ICommand;
 import de.heiden.c64dt.reassembler.command.OpcodeCommand;
 import de.heiden.c64dt.reassembler.command.Subroutine;
 import jakarta.xml.bind.annotation.XmlAttribute;

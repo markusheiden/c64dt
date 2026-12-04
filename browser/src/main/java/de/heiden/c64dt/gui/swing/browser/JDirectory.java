@@ -2,7 +2,6 @@ package de.heiden.c64dt.gui.swing.browser;
 
 import java.awt.*;
 import java.util.Arrays;
-import java.util.List;
 
 import javax.swing.*;
 import javax.swing.event.ListDataListener;

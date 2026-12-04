@@ -6,7 +6,6 @@ import java.awt.event.MouseEvent;
 import java.util.Objects;
 
 import javax.swing.*;
-import javax.swing.table.TableColumnModel;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.ApplicationEventPublisher;

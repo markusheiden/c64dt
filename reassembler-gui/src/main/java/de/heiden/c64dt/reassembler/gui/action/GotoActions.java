@@ -1,7 +1,5 @@
 package de.heiden.c64dt.reassembler.gui.action;
 
-import de.heiden.c64dt.reassembler.command.CommandBuffer;
-import de.heiden.c64dt.reassembler.command.ICommand;
 import de.heiden.c64dt.reassembler.command.OpcodeCommand;
 import de.heiden.c64dt.reassembler.gui.CodeTableModel;
 import de.heiden.c64dt.reassembler.gui.util.TableUtil;
