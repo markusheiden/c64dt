@@ -22,7 +22,7 @@ public class DirectoryStream extends AbstractStream {
   private static final byte[] BLOCKS_FREE = encode("BLOCKS FREE");
 
   private @Nullable ByteArrayOutputStream baos;
-  private byte[] content;
+  private final byte[] content;
 
   public DirectoryStream(IDirectory directory) {
     baos = new ByteArrayOutputStream(4096);

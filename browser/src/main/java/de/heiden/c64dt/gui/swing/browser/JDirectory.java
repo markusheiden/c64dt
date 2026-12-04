@@ -19,7 +19,7 @@ import static com.github.cowwoc.requirements10.java.DefaultJavaValidators.requir
  */
 public class JDirectory extends JList<Object> {
   private static final int columns = 28;
-  private int fontSize = 8;
+  private static final int FONT_SIZE = 8;
 
   /**
    * Constructor.
@@ -27,7 +27,7 @@ public class JDirectory extends JList<Object> {
   public JDirectory() {
     setOpaque(true);
     setSelectionMode(ListSelectionModel.SINGLE_SELECTION);
-    var size = new Dimension(16 * fontSize, 0);
+    var size = new Dimension(16 * FONT_SIZE, 0);
     setPreferredSize(size);
     setMaximumSize(size);
     setCellRenderer((list, value, index, isSelected, cellHasFocus) -> {
@@ -143,7 +143,7 @@ public class JDirectory extends JList<Object> {
       }
     });
 
-    var size = new Dimension(columns * fontSize, (directory.getFiles().size() + 1) * fontSize);
+    var size = new Dimension(columns * FONT_SIZE, (directory.getFiles().size() + 1) * FONT_SIZE);
     setPreferredSize(size);
     setMaximumSize(size);
     repaint();

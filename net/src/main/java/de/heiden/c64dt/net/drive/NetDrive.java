@@ -23,8 +23,8 @@ public class NetDrive {
 
   private volatile boolean isRunning;
   private @Nullable Thread thread;
-  private DriveConnection connection;
-  private Device device;
+  private final DriveConnection connection;
+  private final Device device;
 
   /**
    * Constructor.

@@ -5,7 +5,6 @@ import java.awt.geom.Rectangle2D;
 
 import javax.swing.*;
 
-import de.heiden.c64dt.disk.IBAM;
 import de.heiden.c64dt.disk.IDiskImage;
 import org.jspecify.annotations.Nullable;
 
@@ -13,9 +12,9 @@ import org.jspecify.annotations.Nullable;
  * Component for displaying a BAM.
  */
 public class JBam extends JComponent {
-  private Color free;
-  private Color used;
-  private Color error;
+  private final Color free;
+  private final Color used;
+  private final Color error;
 
   private @Nullable IDiskImage diskImage;
   private int left;

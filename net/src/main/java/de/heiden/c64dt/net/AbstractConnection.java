@@ -19,7 +19,7 @@ public abstract class AbstractConnection {
   private static final int IDX_MAGIC2 = 1;
 
   private final SocketAddress source;
-  private @Nullable SocketAddress destination;
+  private final @Nullable SocketAddress destination;
   private @Nullable SocketAddress lastDestination;
   protected final int packetSize;
   private final byte magic1;

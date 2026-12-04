@@ -73,7 +73,7 @@ public enum FileType {
     private static @Nullable Map<String, FileType> extensions;
 
     private final byte code;
-    private String extension;
+    private final String extension;
 
     /**
      * Get type code.

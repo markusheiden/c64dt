@@ -89,7 +89,6 @@ subprojects {
                 "EffectivelyPrivate",
                 "EmptyBlockTag",
                 "EnumOrdinal",
-                "FieldCanBeFinal",
                 "IdentifierName",
                 "ImmutableEnumChecker",
                 "InconsistentOverloads",

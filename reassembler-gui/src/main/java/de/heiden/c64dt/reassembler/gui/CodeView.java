@@ -8,7 +8,6 @@ import java.util.Objects;
 import javax.swing.*;
 import javax.swing.event.ListSelectionEvent;
 import javax.swing.event.ListSelectionListener;
-import javax.swing.table.TableColumnModel;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.ApplicationEventPublisher;
@@ -36,7 +35,7 @@ public class CodeView implements ApplicationListener<ReassemblerEvent> {
   /**
    * Model.
    */
-  private CodeTableModel model;
+  private final CodeTableModel model;
 
   /**
    * Context menu.

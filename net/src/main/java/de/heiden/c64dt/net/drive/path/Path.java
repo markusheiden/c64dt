@@ -24,7 +24,7 @@ import static java.util.Locale.ROOT;
 public class Path extends AbstractPath {
     private static final byte SPACE = encode(' ');
 
-    private File directory;
+    private final File directory;
 
     public Path(@Nullable IPath parent, File directory) throws FileNotFoundException {
         super(parent);

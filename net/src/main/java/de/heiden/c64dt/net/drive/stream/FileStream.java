@@ -9,7 +9,7 @@ import java.io.RandomAccessFile;
  * Stream for a java.io.File.
  */
 public class FileStream extends AbstractStream {
-  private RandomAccessFile file;
+  private final RandomAccessFile file;
 
   public FileStream(File file) throws FileNotFoundException {
     if (!file.isFile()) {

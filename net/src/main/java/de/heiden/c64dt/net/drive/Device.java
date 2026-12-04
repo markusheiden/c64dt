@@ -20,9 +20,9 @@ import static java.util.Locale.ROOT;
 public class Device {
     private static final byte COMMAND_CHANNEL = 15;
 
-    private IStream[] streams;
+    private final IStream[] streams;
     private byte[] error;
-    private IPath path;
+    private final IPath path;
 
     /**
      * Constructor.
