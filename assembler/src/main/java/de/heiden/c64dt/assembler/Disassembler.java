@@ -24,16 +24,6 @@ public class Disassembler {
   }
 
   /**
-   * List BASIC header if program starts at $0801 and disassemble.
-   *
-   * @param code Code buffer.
-   * @param output Output for reassembled code.
-   */
-  public void disassemble(ICodeBuffer code, Writer output) throws IOException {
-    listAndDisassemble(code, output, code.getCurrentAddress() == 0x0801);
-  }
-
-  /**
    * List BASIC header and disassemble.
    *
    * @param code Code buffer.
@@ -51,6 +41,16 @@ public class Disassembler {
       }
     }
     output.flush();
+  }
+
+  /**
+   * List BASIC header if program starts at $0801 and disassemble.
+   *
+   * @param code Code buffer.
+   * @param output Output for reassembled code.
+   */
+  public void disassemble(ICodeBuffer code, Writer output) throws IOException {
+    listAndDisassemble(code, output, code.getCurrentAddress() == 0x0801);
   }
 
   /**
