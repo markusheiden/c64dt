@@ -550,7 +550,7 @@ public class CommandBuffer implements Iterable<ICommand> {
     }
 
     // Remove label, because the address is no more referenced.
-    Object removed = labels.remove(referenced);
+    labels.remove(referenced);
     // There needs to be a label, if there had been a reference.
 
     // Label has been removed.
