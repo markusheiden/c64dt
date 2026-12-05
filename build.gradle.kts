@@ -115,7 +115,6 @@ subprojects {
                 "UnsynchronizedOverridesSynchronized",
                 "UnusedException",
                 "UnusedMethod",
-                "UnusedVariable",
                 "Var",
                 "VarWithPrimitive"
             )
