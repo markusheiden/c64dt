@@ -121,6 +121,8 @@ public class Device {
         }
 
         @Override
+        // The path is not used yet.
+        @SuppressWarnings("UnusedVariable")
         public void open(byte[] data) {
             var command = C64Charset.LOWER.toString(data);
             if (command.toLowerCase(ROOT).startsWith("cd:")) {

@@ -208,6 +208,8 @@ public abstract class AbstractDiskImage implements IDiskImage {
    * @param content Sector buffer.
    * @param pos Position in sector buffer.
    */
+  // Not all attributes are evaluated yet.
+  @SuppressWarnings("UnusedVariable")
   protected IFile getFile(byte[] content, int pos) {
     // TODO Evaluate all attributes.
     var mode = FileMode.fileMode(content[pos + 0x02]);
