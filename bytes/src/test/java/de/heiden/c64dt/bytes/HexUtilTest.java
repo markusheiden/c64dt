@@ -16,7 +16,7 @@ public class HexUtilTest {
   }
 
   @Test
-  public void testHexByte() throws Exception {
+  public void testHexByte() {
     assertThat(HexUtil.hexByte(0x00)).isEqualTo("$00");
     assertThat(HexUtil.hexByte(0x12)).isEqualTo("$12");
     assertThat(HexUtil.hexByte(0xFF)).isEqualTo("$FF");

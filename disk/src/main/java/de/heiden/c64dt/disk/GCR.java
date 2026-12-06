@@ -6,6 +6,9 @@ import java.util.Arrays;
 
 import org.jspecify.annotations.Nullable;
 
+import static de.heiden.c64dt.bytes.HexUtil.hexByte;
+import static de.heiden.c64dt.bytes.HexUtil.hexWord;
+
 /**
  * GCR codec.
  * <p>
@@ -31,7 +34,7 @@ public class GCR {
       return;
     }
 
-    System.out.println("length = " + HexUtil.hexWord(length(result)));
+    System.out.println("length = " + hexWord(length(result)));
     System.out.println(toString(result));
   }
 
@@ -215,10 +218,10 @@ public class GCR {
   private static String toString(int[] table) {
     var out = new StringBuilder(256 * 5);
     for (var i = 0; i < table.length; ) {
-      out.append(HexUtil.hexWord(i));
+      out.append(hexWord(i));
       out.append(": ");
       for (var j = 0; j < 16; i++, j++) {
-        out.append(table[i] >= 0 ? HexUtil.hexByte(table[i]) : "---");
+        out.append(table[i] >= 0 ? hexByte(table[i]) : "---");
         out.append(", ");
       }
       out.append("\n");
