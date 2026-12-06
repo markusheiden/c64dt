@@ -1,7 +1,5 @@
 package de.heiden.c64dt.disk;
 
-import de.heiden.c64dt.bytes.HexUtil;
-
 import java.util.Arrays;
 
 import org.jspecify.annotations.Nullable;
